@@ -42,8 +42,18 @@ Quick date navigation can also be accessed from the "Go to" tab, with the shortc
 The tools available are as follows:
 
 1. **Save** - Save the current timesheet records
-2. **Parked time** - Initiate the process to extract all park times. `start` and `end` are the default values, but these can be changed to dates by clicking in the entry box. `start` should be before `end`, otherwise you will end up with no records extracted. Leaving the defaults will mean extracting all records.
+2. **Parked time** - Initiate the process to extract all park times. `start` and `end` are the default values, but these can be changed to dates by clicking in the entry box. `start` should be before `end`, otherwise you will end up with no records extracted. Leaving the defaults will mean extracting all records. Records are extracted to a tab delimited text file.
 
   ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot8.png)
 
-3. **Certain code** - 
+3. **Certain code** - Similar to the parked time function above, 'certain code' will run an extract of all the records for a particular code. Again, the records (if any) will be extracted to a tab delimited text file.
+
+  ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot9.png)
+
+4. **Alarm settings** - The default alarm is set to go off every Friday afternoon at 17:00 local system time and is initially off. Users can change the default popup details like its title and its message, add and delete alarms, and obviously change their settings. An alarm that repeats will ring again next week at the same time if the tool is open. An alarm that does not repeat will be switched off after it rings.
+
+  ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot10.png)
+
+5. **Shortcuts** - These detail the shortcuts used when recording codes in the table view area. Basically, users can see here what shortcuts are available, set new shortcuts and delete old shortcuts. Default ones include `tr` for the training code and `da` for the data analytics authorised project code (both of which I can never remember hence why these are defaults).
+
+  ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot11.png)
