@@ -12,8 +12,38 @@ Columns can be described as follows:
 5. **Park** - Accepts 2 values: `Y` or `N`. `Y` will indicate that the code is parked; meaning it is not yet opened on the system. Using `Y` will make the time charged to this code available for export through "Tools" > "Parked time".
 6. **Description** - Any other details a user might want to add.
 7. **S** through **F** - These will hold numbers with 1 decimal place for the hours charged throughout the week. Each column represent one day of the week starting at Saturday.
+8. **Total** - This columns adds up all the hours for this particular code. This column is not editable.
 
 Clicking any of the table headers will sort the table in ascending order (or descending order when clicked again).
 
 Sample filled tool:
-![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/Capture1.png)
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot5.png)
+
+### Checking total time
+The top right part of the tool displays the total hours for the week per day, time type and type. This helps a user to see at a glance how much of each type they have and since a user must have 40 hours at regular time and any additional times to overtime, it becomes easier to move hours around so as to hit the 40 regular hours mark easier.
+
+This area updates automatically as and when the tableview area is updated.
+
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot3.png)
+
+### Picking the date
+The top left part of the tool always displays the date denoting the week's Friday. The tool defaults to the current week, but this can be changed by clicking on it and picking any date (the tool will automatically pick the Friday following the chosen date if the chosen date is not a Friday).
+
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot4.png)
+
+Quick date navigation can also be accessed from the "Go to" tab, with the shortcut keys available.
+
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot6.png)
+
+### Tools available
+
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot7.png)
+
+The tools available are as follows:
+
+1. **Save** - Save the current timesheet records
+2. **Parked time** - Initiate the process to extract all park times. `start` and `end` are the default values, but these can be changed to dates by clicking in the entry box. `start` should be before `end`, otherwise you will end up with no records extracted. Leaving the defaults will mean extracting all records.
+
+  ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot8.png)
+
+3. **Certain code** - 
