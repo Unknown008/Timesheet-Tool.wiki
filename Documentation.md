@@ -29,7 +29,9 @@ This area updates automatically as and when the tableview area is updated.
 ### Picking the date
 The top left part of the tool always displays the date denoting the week's Friday. The tool defaults to the current week, but this can be changed by clicking on it and picking any date (the tool will automatically pick the Friday following the chosen date if the chosen date is not a Friday).
 
-![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot4.png)
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/Snapshot4.png)
+
+The buttons '<' and '>' can be clicked for quick navigation between weeks. Be sure you have saved the current displayed week before moving to the next if you made any changes!
 
 Quick date navigation can also be accessed from the "Go to" tab, with the shortcut keys available.
 
@@ -37,7 +39,7 @@ Quick date navigation can also be accessed from the "Go to" tab, with the shortc
 
 ### Tools available
 
-![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot7.png)
+![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/Snapshot7.png)
 
 The tools available are as follows:
 
@@ -57,3 +59,7 @@ The tools available are as follows:
 5. **Shortcuts** - These detail the shortcuts used when recording codes in the table view area. Basically, users can see here what shortcuts are available, set new shortcuts and delete old shortcuts. Default ones include `tr` for the training code and `da` for the data analytics authorised project code (both of which I can never remember hence why these are defaults).
 
   ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/TS%20Snapshot11.png)
+
+6. **SQL Query** - This feature allows a user to query the database used to a view and extract any tables they obtain as result.
+
+  ![TS Snapshot](https://dl.dropboxusercontent.com/u/23298677/Snapshot12.png)
